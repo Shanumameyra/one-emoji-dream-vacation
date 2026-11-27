@@ -48,4 +48,9 @@
 - GitHub About: homepage https://make.fun/bounty/u-grand-elephant-19-one-emoji-one-dream-vacation-62879a35, topic makefun (diatur setelah repo dibuat).
 - LICENSE: MIT, berisi SPDX-License-Identifier: MIT.
 - .makefun/owner.json: {"wallet":"8QhbYm7kNGpZ2FsrtVL1unDtK2KE7pcKcfXRfnZKu4jr"}.
-- Kit tarball sha256: (lihat kit-one-emoji-vacation/kit.tar.gz)
+- Kit tarball sha256: 9055e3a76d82a28ec8d4fd4a9bf717f508d3838a99981d4a75b94bd34d50f57b
+
+## Repo (27 Nov 2026 ~12:23 WIB)
+- Repo: https://github.com/Shanumameyra/one-emoji-dream-vacation
+- Commit: d5ab7a27cf687f7a8fdc2ece82e8c6ba82a85785 (branch main, pushed)
+- GitHub About terverifikasi: homepage https://make.fun/bounty/u-grand-elephant-19-one-emoji-one-dream-vacation-62879a35, topic makefun.
